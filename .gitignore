@@ -1,0 +1,9 @@
+#Python byte-code and caches
+__pycache__/
+*.pyc
+.pytest_cache/
+#virtual environments
+.venv/
+venv/
+#PyCharm project settings
+.idea/
