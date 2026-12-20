@@ -1,0 +1,42 @@
+{"id": "q01", "type": "factoid", "question": "What is the maximum line length recommended by PEP 8 for code?", "gold_docs": ["pep-0008"], "answer_keywords": ["79"]}
+{"id": "q02", "type": "factoid", "question": "How long should docstrings and comments lines be according to the style guide?", "gold_docs": ["pep-0008"], "answer_keywords": ["72"]}
+{"id": "q03", "type": "factoid", "question": "How many spaces per indentation level does PEP 8 recommend?", "gold_docs": ["pep-0008"], "answer_keywords": ["4 spaces"]}
+{"id": "q04", "type": "factoid", "question": "What naming convention should class names use?", "gold_docs": ["pep-0008"], "answer_keywords": ["CapWords"]}
+{"id": "q05", "type": "factoid", "question": "What kind of quotes should always be used around docstrings?", "gold_docs": ["pep-0257"], "answer_keywords": ["triple double quotes"]}
+{"id": "q06", "type": "paraphrase", "question": "Which aphorism says that namespaces are a great idea?", "gold_docs": ["pep-0020"], "answer_keywords": ["honking great idea"]}
+{"id": "q07", "type": "paraphrase", "question": "What is the nickname people use for the := operator?", "gold_docs": ["pep-0572"], "answer_keywords": ["walrus"]}
+{"id": "q08", "type": "factoid", "question": "In which Python version were assignment expressions added?", "gold_docs": ["pep-0572"], "answer_keywords": ["3.8"]}
+{"id": "q09", "type": "factoid", "question": "What exception does zip raise with strict=True when the iterables have different lengths?", "gold_docs": ["pep-0618"], "answer_keywords": ["ValueError"]}
+{"id": "q10", "type": "factoid", "question": "Which dunder method implements the @ matrix multiplication operator?", "gold_docs": ["pep-0465"], "answer_keywords": ["__matmul__"]}
+{"id": "q11", "type": "factoid", "question": "What configuration file marks a directory as a virtual environment?", "gold_docs": ["pep-0405"], "answer_keywords": ["pyvenv.cfg"]}
+{"id": "q12", "type": "factoid", "question": "Which key in pyvenv.cfg makes the system site-packages visible inside a venv?", "gold_docs": ["pep-0405"], "answer_keywords": ["include-system-site-packages"]}
+{"id": "q13", "type": "factoid", "question": "Which two methods must a context manager provide for the with statement?", "gold_docs": ["pep-0343"], "answer_keywords": ["__enter__", "__exit__"]}
+{"id": "q14", "type": "paraphrase", "question": "How can a generator hand off part of its work to another generator and get its return value?", "gold_docs": ["pep-0380"], "answer_keywords": ["yield from"]}
+{"id": "q15", "type": "factoid", "question": "Which dataclass parameter makes instances immutable?", "gold_docs": ["pep-0557"], "answer_keywords": ["frozen"]}
+{"id": "q16", "type": "factoid", "question": "Which operators does PEP 584 add to dict for merge and update?", "gold_docs": ["pep-0584"], "answer_keywords": ["|="]}
+{"id": "q17", "type": "factoid", "question": "What is the syntax chosen for conditional expressions?", "gold_docs": ["pep-0308"], "answer_keywords": ["X if C else Y"]}
+{"id": "q18", "type": "factoid", "question": "What two arguments does a WSGI application callable receive?", "gold_docs": ["pep-3333"], "answer_keywords": ["environ", "start_response"]}
+{"id": "q19", "type": "factoid", "question": "Which parser made the formalization of f-strings in the grammar possible?", "gold_docs": ["pep-0701"], "answer_keywords": ["PEG"]}
+{"id": "q20", "type": "factoid", "question": "What new code object method returns fine-grained source positions for each instruction?", "gold_docs": ["pep-0657"], "answer_keywords": ["co_positions"]}
+{"id": "q21", "type": "factoid", "question": "Which environment variable disables the extra position information in tracebacks?", "gold_docs": ["pep-0657"], "answer_keywords": ["PYTHONNODEBUGRANGES"]}
+{"id": "q22", "type": "factoid", "question": "What annotation marks a variable as a class variable rather than an instance variable?", "gold_docs": ["pep-0526"], "answer_keywords": ["ClassVar"]}
+{"id": "q23", "type": "factoid", "question": "How many underscores are allowed between digits in numeric literals?", "gold_docs": ["pep-0515"], "answer_keywords": ["one underscore"]}
+{"id": "q24", "type": "paraphrase", "question": "Why was the @ decorator syntax nicknamed after a dessert?", "gold_docs": ["pep-0318"], "answer_keywords": ["pie"]}
+{"id": "q25", "type": "factoid", "question": "Which method must an object define to be awaitable, apart from being a native coroutine?", "gold_docs": ["pep-0492"], "answer_keywords": ["__await__"]}
+{"id": "q26", "type": "factoid", "question": "What is the optional if-condition after a case pattern called?", "gold_docs": ["pep-0634"], "answer_keywords": ["guard"]}
+{"id": "q27", "type": "factoid", "question": "Which Java logging package influenced the design of Python's logging module?", "gold_docs": ["pep-0282"], "answer_keywords": ["log4j"]}
+{"id": "q28", "type": "factoid", "question": "Which conversion in an f-string calls repr() on the expression?", "gold_docs": ["pep-0498"], "answer_keywords": ["!r"]}
+{"id": "q29", "type": "factoid", "question": "What file extension do type stub files use?", "gold_docs": ["pep-0484"], "answer_keywords": [".pyi"]}
+{"id": "q30", "type": "confusable", "question": "Which PEP lets you write list[int] instead of typing.List[int]?", "gold_docs": ["pep-0585"], "answer_keywords": ["585"]}
+{"id": "q31", "type": "confusable", "question": "Which PEP allows writing int | str as a union type, including in isinstance calls?", "gold_docs": ["pep-0604"], "answer_keywords": ["604"]}
+{"id": "q32", "type": "confusable", "question": "Which PEP introduced a new statement for declaring type aliases?", "gold_docs": ["pep-0695"], "answer_keywords": ["695"]}
+{"id": "q33", "type": "confusable", "question": "Which PEP first introduced f-strings, and which Python version shipped them?", "gold_docs": ["pep-0498"], "answer_keywords": ["498", "3.6"]}
+{"id": "q34", "type": "paraphrase", "question": "When does a case block match everything regardless of the subject?", "gold_docs": ["pep-0634"], "answer_keywords": ["irrefutable"]}
+{"id": "q35", "type": "paraphrase", "question": "What decorator lets you write a context manager as a generator function?", "gold_docs": ["pep-0343"], "answer_keywords": ["contextmanager"]}
+{"id": "q36", "type": "factoid", "question": "Which WSGI environ key holds the input stream for the request body?", "gold_docs": ["pep-3333"], "answer_keywords": ["wsgi.input"]}
+{"id": "q37", "type": "paraphrase", "question": "Can you use several ** unpackings in one function call?", "gold_docs": ["pep-0448"], "answer_keywords": ["**"]}
+{"id": "q38", "type": "unanswerable", "question": "What is the default timeout in seconds for asyncio.wait_for?", "gold_docs": [], "answer_keywords": []}
+{"id": "q39", "type": "unanswerable", "question": "Which PEP introduced the GIL removal build flag --disable-gil?", "gold_docs": [], "answer_keywords": []}
+{"id": "q40", "type": "unanswerable", "question": "How do I configure Django's database connection pooling?", "gold_docs": [], "answer_keywords": []}
+{"id": "q41", "type": "unanswerable", "question": "What is the maximum recursion depth set by default in CPython?", "gold_docs": [], "answer_keywords": []}
+{"id": "q42", "type": "unanswerable", "question": "Which version of NumPy first supported the @ operator on ndarrays?", "gold_docs": [], "answer_keywords": []}
